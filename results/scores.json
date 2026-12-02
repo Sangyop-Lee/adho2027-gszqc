@@ -1,0 +1,506 @@
+{
+ "Jev 1.14": {
+  "runs": 3,
+  "Scholarship/dev": {
+   "kappa": 0.79,
+   "gamma": 0.811,
+   "missed": 26,
+   "extra": 20
+  },
+  "Scholarship/test": {
+   "kappa": 0.767,
+   "gamma": 0.83,
+   "missed": 7.667,
+   "extra": 18
+  },
+  "Scholarship/all": {
+   "kappa": 0.783,
+   "gamma": 0.818,
+   "missed": 33.667,
+   "extra": 38
+  },
+  "Asceticism/dev": {
+   "kappa": 0.696,
+   "gamma": 0.9,
+   "missed": 4.333,
+   "extra": 5
+  },
+  "Asceticism/test": {
+   "kappa": 0.629,
+   "gamma": 0.834,
+   "missed": 3,
+   "extra": 5.667
+  },
+  "Asceticism/all": {
+   "kappa": 0.671,
+   "gamma": 0.876,
+   "missed": 7.333,
+   "extra": 10.667
+  },
+  "both/dev": {
+   "kappa": 0.789,
+   "gamma": 0.84
+  },
+  "both/test": {
+   "kappa": 0.75,
+   "gamma": 0.836
+  },
+  "both/all": {
+   "kappa": 0.777,
+   "gamma": 0.838
+  },
+  "cost_per_run": 0.21,
+  "seconds_per_run": 122.267,
+  "input_tokens_per_run": 5005497,
+  "output_tokens_per_run": 672428,
+  "runs_detail": [
+   {
+    "models": [
+     "jev-1.14.0"
+    ],
+    "input_tokens": 4998676,
+    "output_tokens": 671371,
+    "cost": 0.21,
+    "seconds": 122.3
+   },
+   {
+    "models": [
+     "jev-1.14.0"
+    ],
+    "input_tokens": 5008064,
+    "output_tokens": 672808,
+    "cost": 0.21,
+    "seconds": 122.7
+   },
+   {
+    "models": [
+     "jev-1.14.0"
+    ],
+    "input_tokens": 5009751,
+    "output_tokens": 673105,
+    "cost": 0.21,
+    "seconds": 121.8
+   }
+  ]
+ },
+ "Claude Haiku 5.5, low": {
+  "runs": 3,
+  "Scholarship/dev": {
+   "kappa": 0.717,
+   "gamma": 0.754,
+   "missed": 7.667,
+   "extra": 47.667
+  },
+  "Scholarship/test": {
+   "kappa": 0.692,
+   "gamma": 0.753,
+   "missed": 4,
+   "extra": 46.667
+  },
+  "Scholarship/all": {
+   "kappa": 0.709,
+   "gamma": 0.753,
+   "missed": 11.667,
+   "extra": 94.333
+  },
+  "Asceticism/dev": {
+   "kappa": 0.567,
+   "gamma": 0.83,
+   "missed": 1.333,
+   "extra": 16.333
+  },
+  "Asceticism/test": {
+   "kappa": 0.722,
+   "gamma": 0.813,
+   "missed": 1.333,
+   "extra": 7
+  },
+  "Asceticism/all": {
+   "kappa": 0.628,
+   "gamma": 0.824,
+   "missed": 2.667,
+   "extra": 23.333
+  },
+  "both/dev": {
+   "kappa": 0.718,
+   "gamma": 0.784
+  },
+  "both/test": {
+   "kappa": 0.71,
+   "gamma": 0.773
+  },
+  "both/all": {
+   "kappa": 0.715,
+   "gamma": 0.779
+  },
+  "cost_per_run": 0.192,
+  "seconds_per_run": 167.433,
+  "input_tokens_per_run": 1042097,
+  "output_tokens_per_run": 174841.667,
+  "runs_detail": [
+   {
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "input_tokens": 1042097,
+    "output_tokens": 171394,
+    "cost": 0.19,
+    "seconds": 164.5
+   },
+   {
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "input_tokens": 1042097,
+    "output_tokens": 172821,
+    "cost": 0.191,
+    "seconds": 165.3
+   },
+   {
+    "models": [
+     "claude-haiku-5-5"
+    ],
+    "input_tokens": 1042097,
+    "output_tokens": 180310,
+    "cost": 0.194,
+    "seconds": 172.5
+   }
+  ]
+ },
+ "GPT-6 Luna, low": {
+  "runs": 3,
+  "Scholarship/dev": {
+   "kappa": 0.739,
+   "gamma": 0.793,
+   "missed": 6,
+   "extra": 48
+  },
+  "Scholarship/test": {
+   "kappa": 0.738,
+   "gamma": 0.784,
+   "missed": 4.667,
+   "extra": 38.667
+  },
+  "Scholarship/all": {
+   "kappa": 0.739,
+   "gamma": 0.79,
+   "missed": 10.667,
+   "extra": 86.667
+  },
+  "Asceticism/dev": {
+   "kappa": 0.707,
+   "gamma": 0.876,
+   "missed": 1,
+   "extra": 10.667
+  },
+  "Asceticism/test": {
+   "kappa": 0.707,
+   "gamma": 0.828,
+   "missed": 2,
+   "extra": 5
+  },
+  "Asceticism/all": {
+   "kappa": 0.706,
+   "gamma": 0.86,
+   "missed": 3,
+   "extra": 15.667
+  },
+  "both/dev": {
+   "kappa": 0.752,
+   "gamma": 0.82
+  },
+  "both/test": {
+   "kappa": 0.744,
+   "gamma": 0.799
+  },
+  "both/all": {
+   "kappa": 0.75,
+   "gamma": 0.811
+  },
+  "cost_per_run": 0.125,
+  "seconds_per_run": 154.367,
+  "input_tokens_per_run": 734143,
+  "output_tokens_per_run": 104118,
+  "runs_detail": [
+   {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "input_tokens": 734143,
+    "output_tokens": 103803,
+    "cost": 0.125,
+    "seconds": 155.2
+   },
+   {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "input_tokens": 734143,
+    "output_tokens": 105227,
+    "cost": 0.126,
+    "seconds": 155.5
+   },
+   {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "input_tokens": 734143,
+    "output_tokens": 103324,
+    "cost": 0.125,
+    "seconds": 152.4
+   }
+  ]
+ },
+ "Claude Sonnet 5.5, low": {
+  "runs": 3,
+  "Scholarship/dev": {
+   "kappa": 0.76,
+   "gamma": 0.769,
+   "missed": 6.667,
+   "extra": 63.667
+  },
+  "Scholarship/test": {
+   "kappa": 0.684,
+   "gamma": 0.714,
+   "missed": 3,
+   "extra": 62.333
+  },
+  "Scholarship/all": {
+   "kappa": 0.736,
+   "gamma": 0.747,
+   "missed": 9.667,
+   "extra": 126
+  },
+  "Asceticism/dev": {
+   "kappa": 0.664,
+   "gamma": 0.866,
+   "missed": 0,
+   "extra": 10.667
+  },
+  "Asceticism/test": {
+   "kappa": 0.789,
+   "gamma": 0.843,
+   "missed": 0.667,
+   "extra": 8.333
+  },
+  "Asceticism/all": {
+   "kappa": 0.715,
+   "gamma": 0.858,
+   "missed": 0.667,
+   "extra": 19
+  },
+  "both/dev": {
+   "kappa": 0.768,
+   "gamma": 0.802
+  },
+  "both/test": {
+   "kappa": 0.716,
+   "gamma": 0.747
+  },
+  "both/all": {
+   "kappa": 0.751,
+   "gamma": 0.781
+  },
+  "cost_per_run": 2.376,
+  "seconds_per_run": 52.267,
+  "input_tokens_per_run": 1042097,
+  "output_tokens_per_run": 29214,
+  "runs_detail": [
+   {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "input_tokens": 1042097,
+    "output_tokens": 29150,
+    "cost": 2.376,
+    "seconds": 52.3
+   },
+   {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "input_tokens": 1042097,
+    "output_tokens": 29086,
+    "cost": 2.375,
+    "seconds": 52.5
+   },
+   {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "input_tokens": 1042097,
+    "output_tokens": 29406,
+    "cost": 2.378,
+    "seconds": 52.0
+   }
+  ]
+ },
+ "GPT-6.1 Sol, low": {
+  "runs": 3,
+  "Scholarship/dev": {
+   "kappa": 0.753,
+   "gamma": 0.798,
+   "missed": 2.333,
+   "extra": 60
+  },
+  "Scholarship/test": {
+   "kappa": 0.701,
+   "gamma": 0.794,
+   "missed": 1,
+   "extra": 40.667
+  },
+  "Scholarship/all": {
+   "kappa": 0.737,
+   "gamma": 0.795,
+   "missed": 3.333,
+   "extra": 100.667
+  },
+  "Asceticism/dev": {
+   "kappa": 0.809,
+   "gamma": 0.942,
+   "missed": 0,
+   "extra": 3.333
+  },
+  "Asceticism/test": {
+   "kappa": 0.823,
+   "gamma": 0.883,
+   "missed": 0.667,
+   "extra": 3
+  },
+  "Asceticism/all": {
+   "kappa": 0.813,
+   "gamma": 0.921,
+   "missed": 0.667,
+   "extra": 6.333
+  },
+  "both/dev": {
+   "kappa": 0.778,
+   "gamma": 0.838
+  },
+  "both/test": {
+   "kappa": 0.735,
+   "gamma": 0.817
+  },
+  "both/all": {
+   "kappa": 0.765,
+   "gamma": 0.829
+  },
+  "cost_per_run": 1.994,
+  "seconds_per_run": 273.467,
+  "input_tokens_per_run": 734143,
+  "output_tokens_per_run": 52560.333,
+  "runs_detail": [
+   {
+    "models": [
+     "gpt-6.1-sol"
+    ],
+    "input_tokens": 734143,
+    "output_tokens": 52284,
+    "cost": 1.991,
+    "seconds": 272.1
+   },
+   {
+    "models": [
+     "gpt-6.1-sol"
+    ],
+    "input_tokens": 734143,
+    "output_tokens": 52701,
+    "cost": 1.995,
+    "seconds": 276.0
+   },
+   {
+    "models": [
+     "gpt-6.1-sol"
+    ],
+    "input_tokens": 734143,
+    "output_tokens": 52696,
+    "cost": 1.995,
+    "seconds": 272.3
+   }
+  ]
+ },
+ "GPT-6.2 Sol, low": {
+  "runs": 3,
+  "Scholarship/dev": {
+   "kappa": 0.776,
+   "gamma": 0.813,
+   "missed": 1,
+   "extra": 58
+  },
+  "Scholarship/test": {
+   "kappa": 0.644,
+   "gamma": 0.768,
+   "missed": 1,
+   "extra": 50.333
+  },
+  "Scholarship/all": {
+   "kappa": 0.733,
+   "gamma": 0.796,
+   "missed": 2,
+   "extra": 108.333
+  },
+  "Asceticism/dev": {
+   "kappa": 0.686,
+   "gamma": 0.881,
+   "missed": 0,
+   "extra": 12.667
+  },
+  "Asceticism/test": {
+   "kappa": 0.753,
+   "gamma": 0.836,
+   "missed": 0,
+   "extra": 10.333
+  },
+  "Asceticism/all": {
+   "kappa": 0.711,
+   "gamma": 0.865,
+   "missed": 0,
+   "extra": 23
+  },
+  "both/dev": {
+   "kappa": 0.779,
+   "gamma": 0.837
+  },
+  "both/test": {
+   "kappa": 0.68,
+   "gamma": 0.788
+  },
+  "both/all": {
+   "kappa": 0.747,
+   "gamma": 0.819
+  },
+  "cost_per_run": 1.754,
+  "seconds_per_run": 101.8,
+  "input_tokens_per_run": 740953,
+  "output_tokens_per_run": 27240,
+  "runs_detail": [
+   {
+    "models": [
+     "gpt-6.2-sol"
+    ],
+    "input_tokens": 740953,
+    "output_tokens": 27402,
+    "cost": 1.756,
+    "seconds": 103.6
+   },
+   {
+    "models": [
+     "gpt-6.2-sol"
+    ],
+    "input_tokens": 740953,
+    "output_tokens": 26853,
+    "cost": 1.75,
+    "seconds": 98.1
+   },
+   {
+    "models": [
+     "gpt-6.2-sol"
+    ],
+    "input_tokens": 740953,
+    "output_tokens": 27465,
+    "cost": 1.757,
+    "seconds": 103.7
+   }
+  ]
+ }
+}

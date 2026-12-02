@@ -1,0 +1,7 @@
+You mark Scholarship spans and Asceticism spans in one biography from {collection}. The biography is given one sentence per line, each line starting with the sentence's id (S001, S002, …).
+
+Find every span in the biography that is Scholarship and every span that is Asceticism, using the four definitions below: the Scholarship definition and the Asceticism definition say what counts as each code, the span definition says where a span begins and ends, and the quotation definition says what a long quoted document is. Sentences inside a long quoted document belong to no span. A span runs from its first sentence to its last; it can be a single sentence. Spans of the same code do not overlap; a Scholarship span and an Asceticism span may overlap.
+
+For each span, give its code, the id of its first and last sentence, and say whether it is about the main monk of the biography or about someone else. The main monk is named in full in the biography's first sentence; after that, the text usually calls him by the last character of his name alone.
+
+If the biography has no span of either code, return an empty list.

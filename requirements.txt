@@ -1,0 +1,5 @@
+typesafe-sdk==0.7.4
+openai==3.28.0
+anthropic==1.13.0
+pygamma-agreement==0.5.9  # scoring only
+pyannote.core==6.1.0  # scoring only

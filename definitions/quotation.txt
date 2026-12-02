@@ -1,0 +1,8 @@
+A long quoted document is the text of a written document reproduced over several sentences: a letter (書), memorial (表, 奏), edict (詔), dispatch (移), treatise (論), eulogy (贊, 讚), inscription (銘), poem or ballad (詩, 謠), or a similar document. It begins after the sentence that introduces it (…書曰。, …表曰。, 其辭曰。) and ends where the narrator resumes.
+
+Not part of one:
+- the sentence that introduces it;
+- the narrator's remarks about it: its length or parts, that the rest is omitted, its effect (凡有五篇, 凡數千言, 文多不載, 羅什見論而歎曰);
+- spoken words of any length: conversation, debate, exclamations, vows, sayings (謂…曰, 問曰, 答曰, 歎曰, 誓曰, 時人語曰);
+- a short excerpt of one or two sentences, such as the thesis of his treatise (法性論曰。至極以不變為性。得性以體極為宗。) or a brief letter;
+- a line of scripture he cites (受決品云。天見人人見天。).
